@@ -1,0 +1,219 @@
+12-12 11:08:54.118 11271 11318 I TestRunner: started: checkboxTogglesStatus(com.example.todolist.TodoUiTest)
+12-12 11:08:54.166 11271 11318 W FileTestStorage: Output properties is not supported.
+12-12 11:08:54.167 11271 11318 W xample.todolis: Accessing hidden method Landroid/os/Trace;->setAppTracingAllowed(Z)V (light greylist, reflection)
+12-12 11:08:54.167 11271 11318 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+12-12 11:08:54.173 11271 11271 D EventInjectionStrategy: Creating injection strategy with input manager.
+12-12 11:08:54.174 11271 11271 W xample.todolis: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (light greylist, reflection)
+12-12 11:08:54.174 11271 11271 W xample.todolis: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (light greylist, reflection)
+12-12 11:08:54.174 11271 11271 W xample.todolis: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (light greylist, reflection)
+12-12 11:08:54.180 11271 11271 W xample.todolis: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (light greylist, reflection)
+12-12 11:08:54.180 11271 11271 W xample.todolis: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (light greylist, reflection)
+12-12 11:08:54.180 11271 11271 W xample.todolis: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (light greylist, reflection)
+12-12 11:08:54.180 11271 11318 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@745927]
+12-12 11:08:54.202 11271 11318 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 11:08:54.682 11271 11271 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@f4360c3
+12-12 11:08:54.728  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:08:54.892  1630  1944 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3c3a4ea)
+12-12 11:08:54.893  1630  1643 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@3c3a4ea)
+12-12 11:08:55.323  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:08:55.502 11271 11285 I xample.todolis: Background concurrent copying GC freed 7765(984KB) AllocSpace objects, 0(0B) LOS objects, 50% free, 1735KB/3MB, paused 29.752ms total 195.896ms
+12-12 11:08:55.540 11271 11271 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@c3121cc in: PRE_ON_CREATE
+12-12 11:08:55.544 11271 11271 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 11:08:55.763  1630  1687 I Choreographer: Skipped 41 frames!  The application may be doing too much work on its main thread.
+12-12 11:08:55.851 11271 11271 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@c3121cc in: CREATED
+12-12 11:08:55.870 11271 11271 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.todolist.MainActivity@c3121cc
+12-12 11:08:55.920  1630  1944 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f3141af)
+12-12 11:08:55.973 11271 11271 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@c3121cc in: STARTED
+12-12 11:08:55.974 11271 11271 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.todolist.MainActivity@c3121cc
+12-12 11:08:55.982 11271 11271 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@c3121cc in: RESUMED
+12-12 11:08:55.993 11271 11271 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.todolist.MainActivity@c3121cc
+12-12 11:08:55.981  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:08:56.011  2318  2491 D EGL_emulation: eglMakeCurrent: 0x73063a94a0: ver 3 1 (tinfo 0x73063984a0)
+12-12 11:08:56.011 11271 11271 D OpenGLRenderer: Skia GL Pipeline
+12-12 11:08:56.036  1630  1643 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@f3141af)
+12-12 11:08:56.066  1473  1616 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-12 11:08:56.093  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:08:56.195  1765  1960 I chatty  : uid=10021(com.android.systemui) RenderThread identical 1 line
+12-12 11:08:56.288  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:08:56.849  1630  1944 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@aef75a8)
+12-12 11:08:56.858  1630  1643 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@aef75a8)
+12-12 11:08:56.877 11271 11324 W xample.todolis: Accessing hidden field Lsun/misc/Unsafe;->theUnsafe:Lsun/misc/Unsafe; (light greylist, reflection)
+12-12 11:08:56.949 11271 11271 W xample.todolis: Class androidx.compose.runtime.snapshots.SnapshotStateList failed lock verification and will run slower.
+12-12 11:08:56.949 11271 11271 W xample.todolis: Common causes for lock verification issues are non-optimized dex code
+12-12 11:08:56.949 11271 11271 W xample.todolis: and incorrect proguard optimizations.
+12-12 11:08:56.982 11271 11271 W xample.todolis: Accessing hidden field Landroid/graphics/Insets;->left:I (light greylist, linking)
+12-12 11:08:56.982 11271 11271 W xample.todolis: Accessing hidden field Landroid/graphics/Insets;->top:I (light greylist, linking)
+12-12 11:08:56.982 11271 11271 W xample.todolis: Accessing hidden field Landroid/graphics/Insets;->right:I (light greylist, linking)
+12-12 11:08:56.982 11271 11271 W xample.todolis: Accessing hidden field Landroid/graphics/Insets;->bottom:I (light greylist, linking)
+12-12 11:08:57.031 11271 11271 W xample.todolis: Accessing hidden field Landroid/view/WindowInsets;->CONSUMED:Landroid/view/WindowInsets; (light greylist, reflection)
+12-12 11:08:57.032 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/View;->getViewRootImpl()Landroid/view/ViewRootImpl; (light greylist, reflection)
+12-12 11:08:57.032 11271 11271 W xample.todolis: Accessing hidden field Landroid/view/View$AttachInfo;->mVisibleInsets:Landroid/graphics/Rect; (light greylist, reflection)
+12-12 11:08:57.032 11271 11271 W xample.todolis: Accessing hidden field Landroid/view/ViewRootImpl;->mAttachInfo:Landroid/view/View$AttachInfo; (light greylist, reflection)
+12-12 11:08:57.092 11271 11271 W xample.todolis: Accessing hidden method Landroid/text/SpannableStringInternal;->length()I (light greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->create(Ljava/lang/String;Landroid/view/View;)Landroid/view/RenderNode; (light greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getScaleX()F (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/DisplayListCanvas;->drawRenderNode(Landroid/view/RenderNode;)V (light greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getScaleX()F (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getAlpha()F (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getCameraDistance()F (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getClipToOutline()Z (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getElevation()F (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->isValid()Z (light greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getInverseMatrix(Landroid/graphics/Matrix;)V (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getMatrix(Landroid/graphics/Matrix;)V (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getPivotX()F (dark greylist, linking)
+12-12 11:08:57.122 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getPivotY()F (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getRotationX()F (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getRotationY()F (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getRotation()F (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getScaleX()F (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getScaleY()F (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getTranslationX()F (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getTranslationY()F (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->hasOverlappingRendering()Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->offsetLeftAndRight(I)Z (light greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->offsetTopAndBottom(I)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->start(II)Landroid/view/DisplayListCanvas; (light greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->end(Landroid/view/DisplayListCanvas;)V (light greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setAlpha(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setCameraDistance(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setClipToBounds(Z)Z (light greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setClipToOutline(Z)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setLayerType(I)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 I chatty  : uid=10093(com.example.todolist) identical 1 line
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setLayerType(I)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setElevation(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setHasOverlappingRendering(Z)Z (light greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setOutline(Landroid/graphics/Outline;)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setPivotX(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setPivotY(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setLeftTopRightBottom(IIII)Z (light greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setRotationX(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setRotationY(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setRotation(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setScaleX(F)Z (dark greylist, linking)
+12-12 11:08:57.123 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setScaleY(F)Z (dark greylist, linking)
+12-12 11:08:57.124 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setTranslationX(F)Z (dark greylist, linking)
+12-12 11:08:57.124 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->setTranslationY(F)Z (dark greylist, linking)
+12-12 11:08:57.124 11271 11271 W xample.todolis: Accessing hidden method Landroid/view/RenderNode;->getScaleX()F (dark greylist, linking)
+12-12 11:08:57.255 11271 11323 D HostConnection: HostConnection::get() New Host Connection established 0x7307dd96c0, tid 11323
+12-12 11:08:57.256  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:08:57.256 11271 11323 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1
+12-12 11:08:57.297  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:08:57.301  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:08:57.310 11271 11323 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-12 11:08:57.313 11271 11323 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-12 11:08:57.313 11271 11323 I OpenGLRenderer: Initialized EGL, version 1.4
+12-12 11:08:57.313 11271 11323 D OpenGLRenderer: Swap behavior 1
+12-12 11:08:57.314 11271 11323 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-12 11:08:57.314 11271 11323 D OpenGLRenderer: Swap behavior 0
+12-12 11:08:57.317 11271 11323 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-12 11:08:57.317 11271 11323 D EGL_emulation: eglCreateContext: 0x7307ddbba0: maj 3 min 1 rcv 4
+12-12 11:08:57.323 11271 11323 D EGL_emulation: eglMakeCurrent: 0x7307ddbba0: ver 3 1 (tinfo 0x73101d1760)
+12-12 11:08:57.324 11271 11323 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+12-12 11:08:57.324 11271 11323 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+12-12 11:08:57.331  1473  1499 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-12 11:08:57.352 11271 11271 I Choreographer: Skipped 55 frames!  The application may be doing too much work on its main thread.
+12-12 11:08:57.374 11271 11323 D HostConnection: createUnique: call
+12-12 11:08:57.375 11271 11323 D HostConnection: HostConnection::get() New Host Connection established 0x7307ddbec0, tid 11323
+12-12 11:08:57.404 11271 11323 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1
+12-12 11:08:57.422 11271 11323 D EGL_emulation: eglMakeCurrent: 0x7307ddbba0: ver 3 1 (tinfo 0x73101d1760)
+12-12 11:08:57.432 11271 11323 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 1 2
+12-12 11:08:57.486 11271 11323 I OpenGLRenderer: Davey! duration=1045ms; Flags=0, IntendedVsync=8185856098106, Vsync=8186772764736, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=8186776268276, AnimationStart=8186776516401, PerformTraversalsStart=8186776519776, DrawStart=8186829427693, SyncQueued=8186838991484, SyncStart=8186846533401, IssueDrawCommandsStart=8186846916193, SwapBuffers=8186881818193, FrameCompleted=8186909509776, DequeueBufferDuration=254000, QueueBufferDuration=443000,
+12-12 11:08:57.506  1630  1652 I ActivityManager: Displayed com.example.todolist/.MainActivity: +2s866ms
+12-12 11:08:57.509 11271 11271 W xample.todolis: Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (light greylist, reflection)
+12-12 11:08:57.509 11271 11271 W xample.todolis: Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (light greylist, reflection)
+12-12 11:08:57.509 11271 11271 W xample.todolis: Accessing hidden method Landroid/os/Trace;->traceCounter(JLjava/lang/String;I)V (light greylist, reflection)
+12-12 11:08:57.596  5914  6019 I FontLog : (REDACTED) Received query %s, URI %s
+12-12 11:08:57.602  5914  6019 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-12 11:08:57.685  5914  6019 I FontLog : (REDACTED) Fetch %s end status %s
+12-12 11:08:57.725  1473  1616 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen com.example.todolist#0
+12-12 11:08:57.725  1473  1616 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen com.example.todolist#0
+12-12 11:08:57.789  1760  1760 I GoogleInputMethod: onFinishInput() : Dummy InputConnection bound
+12-12 11:08:57.794  1760  1760 I GoogleInputMethod: onStartInput() : Dummy InputConnection bound
+12-12 11:08:57.797 11271 11328 W xample.todolis: Accessing hidden method Landroid/graphics/FontFamily;-><init>()V (light greylist, reflection)
+12-12 11:08:57.797 11271 11328 W xample.todolis: Accessing hidden method Landroid/graphics/FontFamily;->addFontFromAssetManager(Landroid/content/res/AssetManager;Ljava/lang/String;IZIII[Landroid/graphics/fonts/FontVariationAxis;)Z (light greylist, reflection)
+12-12 11:08:57.797 11271 11328 W xample.todolis: Accessing hidden method Landroid/graphics/FontFamily;->addFontFromBuffer(Ljava/nio/ByteBuffer;I[Landroid/graphics/fonts/FontVariationAxis;II)Z (light greylist, reflection)
+12-12 11:08:57.797 11271 11328 W xample.todolis: Accessing hidden method Landroid/graphics/FontFamily;->freeze()Z (light greylist, reflection)
+12-12 11:08:57.797 11271 11328 W xample.todolis: Accessing hidden method Landroid/graphics/FontFamily;->abortCreation()V (light greylist, reflection)
+12-12 11:08:57.797 11271 11328 W xample.todolis: Accessing hidden method Landroid/graphics/Typeface;->createFromFamiliesWithDefault([Landroid/graphics/FontFamily;Ljava/lang/String;II)Landroid/graphics/Typeface; (light greylist, reflection)
+12-12 11:08:57.801  5914  6019 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-12 11:08:57.822  5914  6019 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-12 11:08:57.828  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:08:57.855  1630  1944 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e941e3e)
+12-12 11:08:57.879  1630  1643 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@e941e3e)
+12-12 11:08:57.912  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:08:58.051  1765  1960 I chatty  : uid=10021(com.android.systemui) RenderThread identical 2 lines
+12-12 11:08:58.087  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:08:58.109 11271 11285 I xample.todolis: Background concurrent copying GC freed 10972(1527KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 3MB/7MB, paused 777us total 399.378ms
+12-12 11:08:58.167 11271 11271 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
+12-12 11:08:58.409 11179 11329 I Finsky:background: [430] Subscription detail: DataSubscriptionInfo{groupIdLevel1=null, serviceProviderName=[Zr1R7g28S8p7iucp_gnNJJtsRl-pgO3Y6eIkCh24Iy0], simCarrierId=1}
+12-12 11:08:58.424 11179 11179 I Finsky:background: [2] onSubscriptionsChanged
+12-12 11:08:58.442 11179 11329 I Finsky:background: [430] playLoggingServerUrl: https://play.googleapis.com/play/log
+12-12 11:08:58.443 11179 11329 I Finsky:background: [430] playLoggingServerTimestampUrl: https://play.googleapis.com/play/log/timestamp
+12-12 11:08:58.924  1630  1944 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@eb16733)
+12-12 11:08:58.945  1630  1643 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@eb16733)
+12-12 11:08:59.263 11271 11338 D ProfileInstaller: Installing profile for com.example.todolist
+12-12 11:08:59.891  1630  1944 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@36caaf0)
+12-12 11:08:59.892  1630  1643 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@36caaf0)
+12-12 11:09:00.204 11271 11271 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@c3121cc in: PAUSED
+12-12 11:09:00.204 11271 11271 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.example.todolist.MainActivity@c3121cc
+12-12 11:09:00.270  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:09:00.350  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:09:00.410 11339 11339 I e.todolist.tes: Late-enabling -Xcheck:jni
+12-12 11:09:00.713  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:09:00.801 11271 11323 D EGL_emulation: eglMakeCurrent: 0x7307ddbba0: ver 3 1 (tinfo 0x73101d1760)
+12-12 11:09:00.816 11339 11339 I e.todolist.tes: The ClassLoaderContext is a special shared library.
+12-12 11:09:00.816 11339 11339 I e.todolist.tes: The ClassLoaderContext is a special shared library.
+12-12 11:09:00.852  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:09:00.862  1630  4090 D HostConnection: HostConnection::get() New Host Connection established 0x72e5123fa0, tid 4090
+12-12 11:09:00.864  1630  4090 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1
+12-12 11:09:00.869  1630  4090 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-12 11:09:00.869  1630  4090 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-12 11:09:00.869  1630  4090 I OpenGLRenderer: Initialized EGL, version 1.4
+12-12 11:09:00.870  1630  4090 D OpenGLRenderer: Swap behavior 1
+12-12 11:09:00.870  1630  4090 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-12 11:09:00.870  1630  4090 D OpenGLRenderer: Swap behavior 0
+12-12 11:09:00.871  1630  1944 I GnssLocationProvider: WakeLock acquired by sendMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@148ae4c)
+12-12 11:09:00.871  1630  1643 I GnssLocationProvider: WakeLock released by handleMessage(REPORT_SV_STATUS, 0, com.android.server.location.GnssLocationProvider$SvStatusInfo@148ae4c)
+12-12 11:09:00.873  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:09:00.873  1630  4090 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-12 11:09:00.873  1630  4090 D EGL_emulation: eglCreateContext: 0x72e5124a40: maj 3 min 1 rcv 4
+12-12 11:09:00.875  1630  4090 D EGL_emulation: eglMakeCurrent: 0x72e5124a40: ver 3 1 (tinfo 0x73063ad380)
+12-12 11:09:00.899  1630  4090 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+12-12 11:09:00.899  1630  4090 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+12-12 11:09:00.914  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:09:00.983  1765  1960 I chatty  : uid=10021(com.android.systemui) RenderThread identical 1 line
+12-12 11:09:01.028  1765  1960 D EGL_emulation: eglMakeCurrent: 0x730963eee0: ver 3 1 (tinfo 0x73097f5400)
+12-12 11:09:01.029  1765  1780 I ndroid.systemu: NativeAlloc concurrent copying GC freed 9541(485KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 5MB/11MB, paused 101us total 263.233ms
+12-12 11:09:01.031  1630  4090 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 1 2
+12-12 11:09:01.236  1630  1639 I system_server: NativeAlloc concurrent copying GC freed 76097(5MB) AllocSpace objects, 19(636KB) LOS objects, 33% free, 12MB/18MB, paused 129us total 329.687ms
+12-12 11:09:01.272 11339 11339 D OpenGLRenderer: Skia GL Pipeline
+12-12 11:09:01.298  1473  1616 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-12 11:09:01.339 11271 11271 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@c3121cc in: STOPPED
+12-12 11:09:01.340 11271 11271 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.example.todolist.MainActivity@c3121cc
+12-12 11:09:01.414 11339 11365 D HostConnection: HostConnection::get() New Host Connection established 0x7307d375e0, tid 11365
+12-12 11:09:01.442  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:09:01.448  1372  1896 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:09:01.460  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:09:01.467 11271 11271 D LifecycleMonitor: Lifecycle status change: com.example.todolist.MainActivity@c3121cc in: DESTROYED
+12-12 11:09:01.468 11271 11271 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 11:09:01.511 11339 11365 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_sync_buffer_data ANDROID_EMU_hwc_color_transform GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1
+12-12 11:09:01.569 11339 11365 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasWideColorDisplay retrieved: 0
+12-12 11:09:01.574 11339 11365 I ConfigStore: android::hardware::configstore::V1_0::ISurfaceFlingerConfigs::hasHDRDisplay retrieved: 0
+12-12 11:09:01.574 11339 11365 I OpenGLRenderer: Initialized EGL, version 1.4
+12-12 11:09:01.574 11339 11365 D OpenGLRenderer: Swap behavior 1
+12-12 11:09:01.574 11339 11365 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-12 11:09:01.574 11339 11365 D OpenGLRenderer: Swap behavior 0
+12-12 11:09:01.580 11339 11365 D eglCodecCommon: setVertexArrayObject: set vao to 0 (0) 0 0
+12-12 11:09:01.580 11339 11365 D EGL_emulation: eglCreateContext: 0x7307d38ee0: maj 3 min 1 rcv 4
+12-12 11:09:01.583 11339 11365 D EGL_emulation: eglMakeCurrent: 0x7307d38ee0: ver 3 1 (tinfo 0x7310131a00)
+12-12 11:09:01.588 11339 11365 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+12-12 11:09:01.589 11339 11365 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+12-12 11:09:01.633  1630  1639 I system_server: NativeAlloc concurrent copying GC freed 2323(273KB) AllocSpace objects, 2(104KB) LOS objects, 33% free, 12MB/18MB, paused 49us total 241.804ms
+12-12 11:09:01.708  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:09:01.713  1372  1896 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:09:01.742  1372  1542 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8298496
+12-12 11:09:01.764  1473  1702 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-12 11:09:01.789 11271 11318 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@745927]
+12-12 11:09:01.793 11271 11318 I TestRunner: finished: checkboxTogglesStatus(com.example.todolist.TodoUiTest)

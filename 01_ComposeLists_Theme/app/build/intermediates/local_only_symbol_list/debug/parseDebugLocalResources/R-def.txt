@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+drawable img_books
+drawable img_camera
+drawable img_coffee
+drawable img_forest
+drawable img_mountains
+drawable img_music
+drawable img_space
+drawable img_travel
+font montserrat_bold
+font montserrat_light
+font montserrat_medium
+font montserrat_regular
+string app_name
+style Theme.ComposeLists

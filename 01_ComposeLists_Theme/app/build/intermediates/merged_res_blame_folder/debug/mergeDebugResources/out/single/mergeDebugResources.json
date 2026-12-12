@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.composelists.app-debug-47:/drawable_img_music.png.flat",
+        "source": "com.example.composelists.app-main-49:/drawable/img_music.png"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/font_montserrat_light.ttf.flat",
+        "source": "com.example.composelists.app-main-49:/font/montserrat_light.ttf"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/drawable_img_books.png.flat",
+        "source": "com.example.composelists.app-main-49:/drawable/img_books.png"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/drawable_img_coffee.png.flat",
+        "source": "com.example.composelists.app-main-49:/drawable/img_coffee.png"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/font_montserrat_regular.ttf.flat",
+        "source": "com.example.composelists.app-main-49:/font/montserrat_regular.ttf"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/font_montserrat_bold.ttf.flat",
+        "source": "com.example.composelists.app-main-49:/font/montserrat_bold.ttf"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/drawable_img_camera.png.flat",
+        "source": "com.example.composelists.app-main-49:/drawable/img_camera.png"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/drawable_img_forest.png.flat",
+        "source": "com.example.composelists.app-main-49:/drawable/img_forest.png"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/drawable_img_mountains.png.flat",
+        "source": "com.example.composelists.app-main-49:/drawable/img_mountains.png"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/drawable_img_space.png.flat",
+        "source": "com.example.composelists.app-main-49:/drawable/img_space.png"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/drawable_img_travel.png.flat",
+        "source": "com.example.composelists.app-main-49:/drawable/img_travel.png"
+    },
+    {
+        "merged": "com.example.composelists.app-debug-47:/font_montserrat_medium.ttf.flat",
+        "source": "com.example.composelists.app-main-49:/font/montserrat_medium.ttf"
+    }
+]
